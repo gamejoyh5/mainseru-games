@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mainseru-games.gitlab.io/sitemap.xml
+Sitemap: https://mainseru-games.appwrite.network/sitemap.xml

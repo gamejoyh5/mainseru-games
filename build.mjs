@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const SITE = {
   name: 'MainSeru Games',
-  url: (process.env.SITE_URL || 'https://mainseru-games.gitlab.io').replace(/\/$/, ''),
+  url: (process.env.SITE_URL || 'https://mainseru-games.appwrite.network').replace(/\/$/, ''),
   hihi: 'https://gamehihi.com/id/',
   img: 'https://gamehihi.com/wp-content/uploads/',
   gsc: process.env.GSC || '',
