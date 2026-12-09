@@ -1,0 +1,54 @@
+space-planet-merge|Space Planet Merge|2026/12/space-planet-merge-thumbnail.jpg|2048|Jatuhkan planet ke luar angkasa, gabungkan planet yang sama menjadi dunia lebih besar, dari asteroid hingga Matahari.
+kitty-cat-2048|Kitty Cat 2048|2026/12/kitty-cat-2048-thumbnail.jpg|2048|Seret kucing lucu ke kucing yang sama untuk menggabungkannya menjadi ras lebih besar, kumpulkan bola benang, jangan sampai rumah penuh.
+2048-time-rush|2048 Time Rush|2026/12/2048-time-rush-thumbnail.jpg|2048|2048 klasik dengan waktu 60 detik. Setiap gabungan menambah waktu, seberapa besar angka yang bisa kamu buat?
+tap-2048|Tap 2048|2026/12/tap-2048-thumb.jpg|2048|Ketuk kelompok angka yang sama untuk menggabungkannya ke blok yang diketuk, buat kombo besar, dan capai 2048.
+play-2048|Play2048|2026/12/play-2048-thumb.jpg|2048|2048 dalam dua mode, Drop Blocks dan Classic. Gabungkan angka yang sama, kalahkan skor terbaikmu, dan capai ubin 2048.
+connect-2048|Connect 2048|2026/12/connect-2048-thumb.jpg|2048|Seret untuk menyambungkan blok bersebelahan dengan angka sama, gabungkan rantai panjang, dan capai angka besar.
+2048-solitaire|2048 Solitaire|2026/12/2048-solitaire-thumb.jpg|2048|Letakkan kartu angka di kolom, gabungkan kartu yang sama, gunakan tempat sampah dengan bijak, dan capai 2048.
+2048-merge-puzzle|2048 Merge Puzzle|2026/12/2048-merge-puzzle-thumb.jpg|2048|Letakkan blok angka di papan, gabungkan 3 angka sama atau lebih, dan buat kombo berantai menuju 2048.
+2048-hexa|2048 Hexa|2026/12/2048-hexa-thumb.jpg|2048|Geser ubin angka ke enam arah di papan heksagon, gabungkan angka yang sama, dan capai 2048.
+toy-car-tumble|Toy Car Tumble|2026/12/toy-car-tumble-thumbnail.jpg|2048|Arahkan pasangan mobil mainan yang jatuh, tumpuk dan gabungkan mobil yang sama hingga menjadi mobil balap emas.
+santa-gift-drop|Santa Gift Drop|2026/12/santa-gift-drop-thumbnail.jpg|2048|Jatuhkan kado Natal ke cerobong, gabungkan kado yang sama, dan buat rantai gabungan sampai ke Sinterklas.
+warung-2048|Warung 2048|2026/12/warung-2048-thumbnail.jpg|2048|Geser dan gabungkan jajanan khas Indonesia, ikuti tantangan harian, dan bangun warung legendaris.
+sawah-hancur-simulator|Sawah Hancur Simulator|2026/12/sawah-hancur-thumbnail.jpg|Simulasi|Bersihkan sawah warisan, tanam dan panen, lunasi utang, kalahkan Raja Tikus, dan ubah sawah jadi Sawah Sultan.
+panda-draw-selamatkan-panda|Panda Draw: Selamatkan Panda|2026/12/panda-draw-thumbnail.jpg|Asah Otak|Gambar satu garis untuk melindungi Bubu si panda dari lebah, lava, dan Ratu Zizi. 55 level, 5 bab cerita, dan Desa Bambu.
+kepung-si-maling|Kepung Si Maling|2026/12/kepung-si-maling.jpg|Asah Otak|Jadi Bripda Bima, pasang polisi di papan heksagon, dan kepung Si Belang sebelum kabur. 50 level cerita dan boss Raja Maling.
+wheelie-river|Wheelie River|2026/12/wheelie-river.jpg|Aksi|Kendalikan tiap roda kursi roda, seberangi jembatan kayu di atas sungai penuh tong, es licin, celah, dan bola besi berayun.
+dimsum-cart-simulator|Dimsum Cart Simulator|2026/12/dimsum-cart-simulator.jpg|Simulasi|Buka gerobak dimsum, kukus siomay dan bakpao, layani pembeli, upgrade gerobak, dan jadi juragan dimsum.
+bukapraktek|BukaPraktek|2026/12/bukapraktek-game.jpg|Simulasi|Jadi dokter yang membuka praktik di kampung, urus izin, periksa pasien dengan termometer dan stetoskop, lalu upgrade praktik.
+test-iq|Test IQ|2026/11/test-iq-game.jpg|Asah Otak|25 teka-teki bentuk dan angka dalam 20 menit, langsung tahu perkiraan IQ kamu. Setiap permainan adalah tes baru.
+math-dash|Math Dash|2026/11/math-dash-game.jpg|Asah Otak|Game lari hitung cepat 3D: pindah jalur dan lewati gerbang dengan jawaban yang benar. Latihan matematika seru.
+anak-kos-akhir-bulan|Anak Kos Akhir Bulan|2026/11/Anak-Kos-Akhir-Bulan.jpg|Simulasi|Uang menipis, akhir bulan makin berat! Atur pengeluaran, hadapi tantangan hidup anak kos, dan uji strategi bertahanmu.
+ukir-permen-dalgona|Ukir Permen Dalgona|2026/11/810b6b49-fd2f-457c-8c34-1adb2d41c3cd-1024x1024.png|Asah Otak|Kerok permen gula 3D mengikuti alur bintang, hati, hingga payung tanpa retak.
+warung-numpuk|Warung Numpuk|2026/11/Warung-Numpuk-hihi.jpg|Simulasi|Jadi pemilik warung: layani pelanggan, kelola dagangan, dan uji kemampuan berbisnismu.
+mandiin-sapi|Mandiin Sapi|2026/11/Tam-cho-bo-HIHI.jpg|Simulasi|Pegang semprotan air, bersihkan lumpur sampai sapi bersih mengilap, dan pecahkan rekor waktumu.
+cuop-duong-pho|Perampok Jalanan|2026/11/GTA-6-Mobile.jpg|Aksi|Game dunia terbuka 3D di kota pantai: curi kendaraan, antar penumpang, dan kabur dari polisi langsung di browser.
+fresh-mart-cozy-supermarket-pluzz|Fresh Mart: Cozy Supermarket Pluzz|2026/11/Fresh-Today-Cozy-Supermarket-pluzz.jpg|Asah Otak|Susun barang di supermarket yang berantakan, pecahkan teka-teki, dan rasakan kepuasan mengatur toko impianmu.
+game-drag-bike|Game Drag Bike|2026/11/Game-Drag-Bike-HIHI.jpg|Balapan|Uji refleks, kuasai motormu, dan rasakan sensasi balapan drag yang menegangkan.
+sieu-thi-bua-bon|Supermarket Berantakan|2026/11/Supermarket-Berantakan.jpg|Asah Otak|Barang berserakan di mana-mana. Terjun ke tantangan menata yang seru dan temukan kegembiraan dalam merapikan segalanya.
+warung-life|Warung Life Simulator HIHI|2026/11/Warung-life-HIHI.jpg|Simulasi|Rasakan sehari berjualan di warung: terima pesanan, sambut pelanggan, dan nikmati serunya usaha kecil.
+boba-shop|Boba Shop|2026/11/Boba-Shop-HIHI.jpg|Simulasi|Pelanggan terus memesan bubble tea. Asah refleks, kelola pesanan, dan jalankan kedai minumanmu sendiri.
+ngomong-cadel|Ngomong Cadel|2026/11/Ngomong-Cadel-Game.jpg|Hiburan|Kata-kata sederhana ternyata bisa bikin lidah keseleo! Uji pengucapanmu dalam tantangan bicara yang unik.
+lets-roll|Let's Roll|2026/11/lets-roll-hihi.jpg|Asah Otak|Menggelindingkan balok terdengar sederhana. Uji kemampuan berpikir dan refleksmu di level-level penuh kejutan.
+splash-wars-hihi|Splash Wars HIHI|2026/11/Splash-Wars.jpg|Aksi|Ikuti pertandingan paintball yang seru, asah koordinasi dan kemampuan menembakmu.
+fart-raft-hihi|Fart Raft HiHi|2026/11/Fart-Raft.jpg|Hiburan|Rakit yang melaju karena kentut! Arahkan rakit melewati rintangan dan nikmati momen konyol bersama teman.
+dai-chien-vo-mom|Perang Kata-kata|2026/11/Dai-chien-vo-mom-1024x1024.png|Hiburan|Adu candaan dan berpikir cepat dalam kompetisi kata-kata yang jenaka.
+dat-bom-hihi-online|Pasang Bom HiHi|2026/11/Dat-Bom-HIHI.jpg|Aksi|Satu bom yang salah tempat bisa membalik pertandingan! Uji refleks dan kerja sama bersama teman.
+con-trung-tien-hoa-hihi|Serangga Berevolusi HIHI|2026/11/Evolusi-Serangga-HiHi.png|Aksi|Dunia serangga penuh bahaya menantimu. Asah refleks, bertahan hidup, dan mulai perjalanan evolusi.
+game-danh-nhau|Game Pertarungan|2026/11/game-danh-nhau.jpg|Aksi|Masuki pertarungan dramatis, lancarkan pukulan telak, dan buktikan siapa petarung terkuat.
+xich-lo-ha-noi|Xích Lô Hà Nội|2026/10/Xich-lo-ha-noi-hihi-1024x1024.png|Simulasi|Jemput penumpang dan susuri jalanan Hanoi yang ramai dengan becak khas Vietnam.
+mot-ngay-lam-thu-ki|Sehari Jadi Sekretaris|2026/10/SEHARI-JADI-SEKRETARIS.png|Simulasi|Banyak tugas kantor menanti. Selesaikan pekerjaan dan uji kemampuanmu menangani banyak hal sekaligus.
+tiem-pho-dau-ngo|Toko Pho Daging Sapi|2026/10/ToKo-Pho-Daging-Sapi.jpg|Simulasi|Buat warung pho sapi milikmu ramai pelanggan, layani pembeli, dan kembangkan bisnismu.
+chao-long-anh-beo|Bubur Lezat Anh Beo|2026/10/Bubur-lezat-ANH-BEO.png|Simulasi|Jadi penjual bubur, layani pelanggan, dan kembangkan kedaimu dalam game simulasi yang santai.
+o-to-bay-hihi|Mobil Terbang HIHI|2026/10/o-to-bay-1024x1024.png|Balapan|Kendarai mobil terbang, lawan gravitasi, dan jelajahi level-level yang seru.
+trap-run-hihi|Trap Run HiHi|2026/10/trap-run-hihi.jpg|Aksi|Hindari jebakan, atasi rintangan, dan uji refleksmu di setiap lari.
+oc-dem-hihi-2|Seafood Malam HiHi|2026/10/Seafood-Malam-Hihi-2.png|Simulasi|Buka kedai seafood malam dan tarik pelanggan sebanyak mungkin. Siap jadi juragan kuliner?
+mot-ngay-lam-mc|Sehari Jadi MC|2026/10/SEHARI-JADI-MC.png|Simulasi|Coba peran sebagai pembawa acara (MC) lewat berbagai skenario yang menarik.
+halloween-hihi|Halloween HiHi|2026/09/Halloween-HiHi.jpg|Hiburan|Game bertema Halloween penuh misteri dan tantangan mengejutkan. Cukup berani menjelajah sampai akhir?
+co-ca-ngua-2|Ludo Kuda (Cờ cá ngựa)|2026/09/co-ca-ngua.jpg|Papan|Perlombaan pion ala ludo dengan banyak kemungkinan di setiap giliran. Gerakkan pion dengan cermat untuk unggul dari lawan.
+apple-worm-puzzle|Apple Worm Puzzle|2026/09/Apple-Worm-Puzzle.jpg|Asah Otak|Cari posisi yang tepat, hindari jalan buntu, dan bawa cacing sampai ke apel.
+apple-worm-world|Apple Worm World|2026/09/Apple-Worm-World.jpg|Asah Otak|Gerakkan cacing dengan tepat, manfaatkan medan, dan temukan cara mencapai apel di setiap level.
+hihi-fruit-merge|HiHi Fruit Merge|2026/09/Hihi-Fruit-Merge.jpg|2048|Gabungkan buah yang sama, buat kombo berwarna-warni, dan kejar skor setinggi mungkin.
+ran-san-moi-hihi|Ular Pemburu HiHi|2026/09/ran-san-moi.jpg|Aksi|Santap makanan untuk tumbuh besar, hindari lawan, dan kuasai arena dalam pertarungan ular.
+co-caro|Gomoku (Cờ caro)|2026/09/co-caro.jpg|Papan|Susun lima simbol berderet sebelum lawan. Atur serangan, bertahan di saat yang tepat, dan temukan langkah penentu.
+hihi-block|HIHI Block|2026/09/HiHi-Block.jpg|Asah Otak|Susun balok dengan cermat, penuhi baris, kumpulkan skor tinggi, dan pecahkan rekormu.

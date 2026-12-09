@@ -1,0 +1,10 @@
+# GitLab Pages: situs sudah dibangun ke folder public/ (node build.mjs), cukup diterbitkan.
+pages:
+  stage: deploy
+  script:
+    - echo "Menerbitkan folder public/"
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
